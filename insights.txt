@@ -1,0 +1,5 @@
+1. Churn rate is 26.54%
+2. New customers churn most
+3. Month-to-month contracts have highest churn
+4. Tech support reduces churn
+5. Fiber optic customers show higher churn
